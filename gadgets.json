@@ -1,0 +1,132 @@
+{
+    "items": [
+        {
+            "sys": {
+                "id": "1"
+            },
+            "fields": {
+                "title": "Laptop",
+                "price": 550.00,
+                "image": {
+                    "fields": {
+                        "file": {
+                            "url": "./images/laptop.jpg"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "sys": {
+                "id": "2"
+            },
+            "fields": {
+                "title": "Laptop",
+                "price": 550.00,
+                "image": {
+                    "fields": {
+                        "file": {
+                            "url": "./images/laptop.jpg"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "sys": {
+                "id": "3"
+            },
+            "fields": {
+                "title": "tv",
+                "price": 300.00,
+                "image": {
+                    "fields": {
+                        "file": {
+                            "url": "./images/tv.png"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "sys": {
+                "id": "4"
+            },
+            "fields": {
+                "title": "tv",
+                "price": 300.00,
+                "image": {
+                    "fields": {
+                        "file": {
+                            "url": "./images/tv2.png"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "sys": {
+                "id": "5"
+            },
+            "fields": {
+                "title": "headphones ",
+                "price": 300.00,
+                "image": {
+                    "fields": {
+                        "file": {
+                            "url": "./images/head4ns.jpg"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "sys": {
+                "id": "6"
+            },
+            "fields": {
+                "title": "headphones",
+                "price": 300.00,
+                "image": {
+                    "fields": {
+                        "file": {
+                            "url": "./images/headphones.jpg"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "sys": {
+                "id": "7"
+            },
+            "fields": {
+                "title": "iphone",
+                "price": 300.00,
+                "image": {
+                    "fields": {
+                        "file": {
+                            "url": "./images/phone.jpg"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "sys": {
+                "id": "8"
+            },
+            "fields": {
+                "title": "iphone",
+                "price": 300.00,
+                "image": {
+                    "fields": {
+                        "file": {
+                            "url": "./images/phone.jpg"
+                        }
+                    }
+                }
+            }
+        }
+    ]
+}
